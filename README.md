@@ -98,7 +98,7 @@ average-pooling layer producing a unified `d=512` feature. `HtFE-img-2` (CNN + R
 
 ## Citation
 
-If this repository helps your research, please cite the FedTopo paper.
+If this repository helps your research, please cite the FedTopo paper. The formal paper is under review.
 
 ## License
 
