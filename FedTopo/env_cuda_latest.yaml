@@ -1,0 +1,16 @@
+name: fedtopo
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - numpy<2
+  - scikit-learn
+  - scipy
+  - h5py
+  - pip
+  - pip:  # use a mirror index if you hit timeouts
+    - torch==2.8.0
+    - torchvision
